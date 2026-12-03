@@ -3,6 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "io.github.neoleovoy_eng.twa",
-        "sha256_cert_fingerprints": ["5F:7E:69:B9:4F:AE:47:1B:06:F7:DF:17:DE:A6:EB:79:D3:1B:75:15:F1:A5:35:7A:44:B6:80:DD:1D:52:C5:61"]
+        "sha256_cert_fingerprints": ["36:B3:DB:4E:6D:EA:66:92:8D:BB:D5:81:3F:BA:A5:5A:FE:69:79:E6:AC:2E:D4:3C:4C:AE:B6:24:DB:4D:78:6F"]
       }
     }]
