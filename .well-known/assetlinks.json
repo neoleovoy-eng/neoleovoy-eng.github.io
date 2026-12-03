@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.neoleovoy_eng.twa",
+        "sha256_cert_fingerprints": ["5F:7E:69:B9:4F:AE:47:1B:06:F7:DF:17:DE:A6:EB:79:D3:1B:75:15:F1:A5:35:7A:44:B6:80:DD:1D:52:C5:61"]
+      }
+    }]
